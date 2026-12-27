@@ -4,83 +4,11 @@
   "river": "Schwarze Elster",
   "current": {
     "waterLevelCm": 53.0,
-    "measuredAt": "2026-12-27T17:00:00"
+    "measuredAt": "2026-12-27T21:00:00"
   },
-  "retrievedAt": "2026-12-27T16:35:32.690691+00:00",
+  "retrievedAt": "2026-12-27T21:08:50.186622+00:00",
   "trend": "gleichbleibend",
   "history": [
-    {
-      "measuredAt": "2026-12-26T17:45:00",
-      "waterLevelCm": 55.0
-    },
-    {
-      "measuredAt": "2026-12-26T18:00:00",
-      "waterLevelCm": 55.0
-    },
-    {
-      "measuredAt": "2026-12-26T18:15:00",
-      "waterLevelCm": 55.0
-    },
-    {
-      "measuredAt": "2026-12-26T18:30:00",
-      "waterLevelCm": 55.0
-    },
-    {
-      "measuredAt": "2026-12-26T18:45:00",
-      "waterLevelCm": 55.0
-    },
-    {
-      "measuredAt": "2026-12-26T19:00:00",
-      "waterLevelCm": 55.0
-    },
-    {
-      "measuredAt": "2026-12-26T19:15:00",
-      "waterLevelCm": 55.0
-    },
-    {
-      "measuredAt": "2026-12-26T19:30:00",
-      "waterLevelCm": 55.0
-    },
-    {
-      "measuredAt": "2026-12-26T19:45:00",
-      "waterLevelCm": 55.0
-    },
-    {
-      "measuredAt": "2026-12-26T20:00:00",
-      "waterLevelCm": 55.0
-    },
-    {
-      "measuredAt": "2026-12-26T20:15:00",
-      "waterLevelCm": 55.0
-    },
-    {
-      "measuredAt": "2026-12-26T20:30:00",
-      "waterLevelCm": 55.0
-    },
-    {
-      "measuredAt": "2026-12-26T20:45:00",
-      "waterLevelCm": 55.0
-    },
-    {
-      "measuredAt": "2026-12-26T21:00:00",
-      "waterLevelCm": 55.0
-    },
-    {
-      "measuredAt": "2026-12-26T21:15:00",
-      "waterLevelCm": 55.0
-    },
-    {
-      "measuredAt": "2026-12-26T21:30:00",
-      "waterLevelCm": 54.0
-    },
-    {
-      "measuredAt": "2026-12-26T21:45:00",
-      "waterLevelCm": 54.0
-    },
-    {
-      "measuredAt": "2026-12-26T22:00:00",
-      "waterLevelCm": 55.0
-    },
     {
       "measuredAt": "2026-12-26T22:15:00",
       "waterLevelCm": 55.0
@@ -383,6 +311,70 @@
     },
     {
       "measuredAt": "2026-12-27T17:00:00",
+      "waterLevelCm": 53.0
+    },
+    {
+      "measuredAt": "2026-12-27T17:15:00",
+      "waterLevelCm": 53.0
+    },
+    {
+      "measuredAt": "2026-12-27T17:30:00",
+      "waterLevelCm": 53.0
+    },
+    {
+      "measuredAt": "2026-12-27T17:45:00",
+      "waterLevelCm": 53.0
+    },
+    {
+      "measuredAt": "2026-12-27T18:00:00",
+      "waterLevelCm": 53.0
+    },
+    {
+      "measuredAt": "2026-12-27T18:15:00",
+      "waterLevelCm": 53.0
+    },
+    {
+      "measuredAt": "2026-12-27T18:30:00",
+      "waterLevelCm": 53.0
+    },
+    {
+      "measuredAt": "2026-12-27T18:45:00",
+      "waterLevelCm": 53.0
+    },
+    {
+      "measuredAt": "2026-12-27T19:00:00",
+      "waterLevelCm": 53.0
+    },
+    {
+      "measuredAt": "2026-12-27T19:15:00",
+      "waterLevelCm": 53.0
+    },
+    {
+      "measuredAt": "2026-12-27T19:30:00",
+      "waterLevelCm": 53.0
+    },
+    {
+      "measuredAt": "2026-12-27T19:45:00",
+      "waterLevelCm": 53.0
+    },
+    {
+      "measuredAt": "2026-12-27T20:00:00",
+      "waterLevelCm": 53.0
+    },
+    {
+      "measuredAt": "2026-12-27T20:15:00",
+      "waterLevelCm": 53.0
+    },
+    {
+      "measuredAt": "2026-12-27T20:30:00",
+      "waterLevelCm": 53.0
+    },
+    {
+      "measuredAt": "2026-12-27T20:45:00",
+      "waterLevelCm": 53.0
+    },
+    {
+      "measuredAt": "2026-12-27T21:00:00",
       "waterLevelCm": 53.0
     }
   ],
